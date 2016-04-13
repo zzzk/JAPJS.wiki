@@ -18,7 +18,8 @@ _JavaScript from 0 to ES6_
  * [Generator-Expressions](https://github.com/zzzk/JAPJS/wiki/Generator-Expressions)
 
 * Introduced with ES 5
- * „strict mode“, getter- & setter
+ * „strict mode“
+ * [getter- & setter](https://github.com/zzzk/JAPJS/wiki/getter-&-setter)
  * [JSON](https://github.com/zzzk/JAPJS/wiki/JSON)
  * reflection on object properties
 
