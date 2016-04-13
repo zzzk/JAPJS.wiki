@@ -1,4 +1,4 @@
-- let and var ‘global’ or in a function block are the same
+``- let and var ‘global’ or in a function block are the same
 - let in a block is not visible outside of the block, but var yes
 
 ``{
