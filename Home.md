@@ -25,6 +25,8 @@ _JavaScript from 0 to ES6_
 
 * Introduced with ES 6
  * Klassen, Module, semantisch in ähnlicher Terminologie wie ES5 strict
- * Iterators, for/of loops, generator & generator expressions, arrow functions, binary data, typed arrays, collections, promises, math enhancements, 
+ * Iterators, for/of loops, generator & generator expressions
+ * [arrow functions](https://github.com/zzzk/JAPJS/wiki/arrow-functions)
+ * binary data, typed arrays, collections, promises, math enhancements, 
  * [reflection](https://github.com/zzzk/JAPJS/wiki/Reflection)
  * proxies
