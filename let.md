@@ -2,8 +2,11 @@
 - let in a block is not visible outside of the block, but var yes
 
 {
+
   var a = 2
+
   let b = 3
+
 }
 
 alert (a) //2
