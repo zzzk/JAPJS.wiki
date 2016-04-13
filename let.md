@@ -7,4 +7,5 @@
 }
 
 alert (a) //2
+
 alert (b) //b is not defined(..)
