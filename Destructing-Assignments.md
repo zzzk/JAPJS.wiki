@@ -45,3 +45,8 @@ var {q,p} = o;
 console.log(p); // 42
 console.log(q); // true
 ```
+
+#Extrem praktisch
+```javascript
+const { Loader, main } = require('toolkit/loader');
+```
