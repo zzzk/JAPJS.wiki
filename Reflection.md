@@ -18,15 +18,15 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 
 
 # Reflect.deleteProperty()
-`var obj = { x: 1, y: 2 };`
-`Reflect.deleteProperty(obj, "x"); // true`
-`obj; // { y: 2 }`
+    var obj = { x: 1, y: 2 };
+    Reflect.deleteProperty(obj, "x"); // true
+    obj; // { y: 2 }
 
 
 # Reflect.get()
-`// Object`
-`var obj = { x: 1, y: 2 };`
-`Reflect.get(obj, "x"); // 1`
+    // Object
+    var obj = { x: 1, y: 2 };
+    Reflect.get(obj, "x"); // 1
 
 // Array
-`Reflect.get(["zero", "one"], 1); // "one"`
+    Reflect.get(["zero", "one"], 1); // "one"
