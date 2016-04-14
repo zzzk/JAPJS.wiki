@@ -9,6 +9,17 @@ _console.log(addFun(1,2));_<br />
 **becomes:**<br />
 _addFun = (p1, p2) => p1 + p2;_<br />
 _console.log(addFun(1,2));_<br />
+**Another sample:**<br />
+_var a = [_<br />
+  _"Hydrogen",_<br />
+  _"Helium",_<br />
+  _"Lithium",_<br />
+  _"Beryl­lium"_<br />
+_];_<br />
+<br />
+_var a3 = a.map( s => s.length );_<br />
+<br />
+_console.log(a3);_<br />
 <br />
 **Also default values and rest parameters are possible**<br />
 _advancedFun = (p1 = 1, p2) => p1 + p2;_<br />
