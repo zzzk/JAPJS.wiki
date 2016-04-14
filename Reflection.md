@@ -27,6 +27,6 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
     // Object
     var obj = { x: 1, y: 2 };
     Reflect.get(obj, "x"); // 1
-
-// Array
+    
+    // Array
     Reflect.get(["zero", "one"], 1); // "one"
