@@ -8,3 +8,17 @@ https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Operators/Destruc
 {a, b} = {a:1, b:2}
 {a, b, ...rest} = {a:1, b:2, c:3, d:4}  //ES7
 ```
+
+#Einfaches Beispiel
+
+```javascript
+var foo = ["one", "two", "three"];
+
+// ohne Destrukturierung
+var one   = foo[0];
+var two   = foo[1];
+var three = foo[2];
+
+// mit Destrukturierung
+var [one, two, three] = foo;
+```
