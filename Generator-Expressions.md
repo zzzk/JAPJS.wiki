@@ -5,9 +5,12 @@ http://www.ilker.de/javascript-trickshot-generator-expressions.html
 
 ```javascript
 function* anotherGenerator(i) {
+  console.log('step another gen 1');
   yield i + 1;
+  console.log('step another gen 2');
   yield i + 2;
   yield i + 3;
+  
 }
 
 function* generator(i){
