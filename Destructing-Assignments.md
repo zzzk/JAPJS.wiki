@@ -22,6 +22,16 @@ var three = foo[2];
 var [one, two, three] = foo;
 ```
 
+#Rückgabewerte teilweise ignorieren
+```javascript
+function f() {
+  return [1, 2, 3];
+}
+
+var [a, , b] = f();
+console.log("A ist " + a + " B ist " + b);
+```
+
 # Variablen tauschen
 ```javascript
 [a, b] = [b, a];
