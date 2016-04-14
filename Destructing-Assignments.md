@@ -23,7 +23,7 @@ var three = foo[2];
 var [one, two, three] = foo;
 ```
 
-# Variabeln tauschen
+# Variablen tauschen
 ```javascript
 [a, b] = [b, a];
 ```
