@@ -22,3 +22,8 @@ var three = foo[2];
 // mit Destrukturierung
 var [one, two, three] = foo;
 ```
+
+# Variabeln tauschen
+```javascript
+[a, b] = [b, a];
+```
