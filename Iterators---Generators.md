@@ -11,4 +11,4 @@ It is possible to give Iterable behaviour to custom Objects.
         yield "Thursday";
         yield "Friday";
     };
-    [...workingDaysIterable] //--> ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+    [...workingDaysIterable]//->["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
