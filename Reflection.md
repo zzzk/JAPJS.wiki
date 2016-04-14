@@ -12,7 +12,13 @@ d.getFullYear(); // 1776
 
 # Reflect.defineProperty()
 var obj = {};
-Reflect.defineProperty(obj, "x", {value: 7}); // true
+if (Reflect.defineProperty(obj, "x", {value: 7})) { // true
 obj.x; // 7
+}
 
+
+# Reflect.deleteProperty()
+var obj = { x: 1, y: 2 };
+Reflect.deleteProperty(obj, "x"); // true
+obj; // { y: 2 }
 
