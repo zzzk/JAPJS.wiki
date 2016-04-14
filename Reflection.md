@@ -1,7 +1,7 @@
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Reflect
 
 # Reflect.apply
-`Reflect.apply(Math.abs, undefined, [-4])`
+    Reflect.apply(Math.abs, undefined, [-4])
 
 
 # Reflect.construct
@@ -11,10 +11,10 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 
 
 # Reflect.defineProperty()
-`var obj = {};`
-`if (Reflect.defineProperty(obj, "x", {value: 7})) { // true`
-`obj.x; // 7`
-`}`
+    var obj = {};
+    if (Reflect.defineProperty(obj, "x", {value: 7})) { // true
+    obj.x; // 7
+    }
 
 
 # Reflect.deleteProperty()
