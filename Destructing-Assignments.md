@@ -40,7 +40,7 @@ console.log("A ist " + a + " B ist " + b);
 #Object-Destrukturierung
 ```javascript
 var o = {p: 42, q: true};
-var {q,p} = o;
+var {q, p} = o;
 
 console.log(p); // 42
 console.log(q); // true
