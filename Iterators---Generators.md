@@ -12,3 +12,6 @@ It is possible to give Iterable behaviour to custom Objects.
         yield "Friday";
     };
     [...workingDaysIterable]//->["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+    for(day of workingDaysIterable) {
+        console.log(day)
+    }
