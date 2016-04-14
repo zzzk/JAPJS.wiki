@@ -5,9 +5,9 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 
 
 # Reflect.construct
-`var d = Reflect.construct(Date, [1776, 6, 4]);
-d instanceof Date; // true
-d.getFullYear(); // 1776`
+    var d = Reflect.construct(Date, [1776, 6, 4]);
+    d instanceof Date; // true
+    d.getFullYear(); // 1776
 
 
 # Reflect.defineProperty()
