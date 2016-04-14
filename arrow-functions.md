@@ -24,4 +24,7 @@ _console.log(a3);_<br />
 _advancedFun = (p1 = 1, p2) => p1 + p2;_<br />
 _console.log(advancedFun(undefined, 2));_<br />
 <br />
+_countFun = (...p) => p.length;_<br />
+_console.log(countFun(1,2,3,4));_<br />
+<br />
 https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions<br />
