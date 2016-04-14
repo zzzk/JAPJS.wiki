@@ -27,3 +27,12 @@ var [one, two, three] = foo;
 ```javascript
 [a, b] = [b, a];
 ```
+
+#Object-Destrukturierung
+```javascript
+var o = {p: 42, q: true};
+var {q,p} = o;
+
+console.log(p); // 42
+console.log(q); // true
+```
