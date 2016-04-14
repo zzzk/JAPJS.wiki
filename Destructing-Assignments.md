@@ -2,7 +2,8 @@ https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Operators/Destruc
 
 #Syntax
 
+```javascript
 [a, b] = [1, 2]
 [a, b, ...rest] = [1, 2, 3, 4, 5]
 {a, b} = {a:1, b:2}
-{a, b, ...rest} = {a:1, b:2, c:3, d:4}  //ES7
+{a, b, ...rest} = {a:1, b:2, c:3, d:4}  //ES7```
