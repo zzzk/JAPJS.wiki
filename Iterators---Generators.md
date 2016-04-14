@@ -2,10 +2,13 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Gene
 
 ## User-defined Iterables
 It is possible to give Iterable behaviour to custom Objects.
-`var myIterable2 = {}
-myIterable2[Symbol.iterator] = function* () {
-yield "Monday";
-yield "Tuesday";
-yield "Thursday";
-yield "Friday";
-};`
+
+     var workingDaysIterable = {}
+     workingDaysIterable[Symbol.iterator] = function* () {
+        yield "Monday";
+        yield "Tuesday";
+        yield "Wednesday";
+        yield "Thursday";
+        yield "Friday";
+    };
+    [...workingDaysIterable] //--> ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
