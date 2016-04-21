@@ -2,7 +2,14 @@
 
 _JavaScript from 0 to ES6_
 
-##Table of Content
+##Table of Contents
+
+### From Java 2 JavaScript - _common pitfalls_
+
+1. Inheritance and prototypes
+1. This and that
+
+### History
 
 * Introduced with JS 1.6
  * [Array Extras](https://github.com/zzzk/JAPJS/wiki/Array-Extras)
