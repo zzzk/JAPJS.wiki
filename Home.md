@@ -6,7 +6,7 @@ _JavaScript from 0 to ES6_
 
 ### From Java 2 JavaScript - _common pitfalls_
 
-1. Inheritance and prototypes
+1. Objects & Inheritance 2 Objects & and prototypes
 1. This and that
 
 ### History
