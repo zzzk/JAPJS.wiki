@@ -6,8 +6,8 @@
     var a = 2
     let b = 3
   }
-alert (a) //2
-alert (b) //b is not defined(..)
+console.log (a) //2
+console.log (b) //b is not defined(..)
 ```
-[try it ](http://babeljs.io/repl/#?evaluate=true&lineWrap=false&presets=es2015%2Creact%2Cstage-2&code=%7B%0A%0Alet%20a%20%3D%205%3B%0Aconsole.log(a)%3B%0A%0A%7D%0A%0Aconsole.log(a)%3B)
+[try it ](http://babeljs.io/repl/?foo(55);#?evaluate=true&lineWrap=false&presets=es2015%2Creact%2Cstage-2&code=%7B%0A%20%20var%20a%20%3D%202%0A%20%20let%20b%20%3D%203%0A%7D%0Aconsole.log(a)%3B%20%2F%2F2%0Aconsole.log(b)%3B%20%2F%2Fb%20is%20not%20defined(..))
 
