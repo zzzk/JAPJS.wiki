@@ -5,6 +5,18 @@ In JavaScript (at least I) think in Objects and Functions. Although Functions ar
 
 ### Objects
 
+* Objects have properties
+* Properties can be Objects or Functions
+
+### Functions
+
+* Functions can be executed at run-time
+
+## Prototypes
+
+* Prototypes are objects. They are referenced by other Objects.
+* Properties of Prototypes are 'transparent' accessible by the Objects that refer to the Prototype. 
+* Prototype can be chained.
 
 * constructor functions
 
