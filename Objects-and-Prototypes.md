@@ -63,7 +63,7 @@ console.log(myFather.name());
 ```
 
 
-[try it](http://babeljs.io/repl/#?evaluate=true&lineWrap=false&presets=es2015%2Creact%2Cstage-2&code=function%20Person(first%2C%20last)%20%7B%0A%20%20%20%20this.firstName%20%3D%20first%3B%0A%7D%0A%0Avar%20myFather%20%3D%20new%20Person(%22John%22)%3B%0Avar%20myMother%20%3D%20new%20Person(%22Sally%22)%3B%0A%0APerson.prototype.lastName%20%3D%20%22Doe%22%3B%0A%0Aconsole.log(myFather.firstName%2C%20myFather.lastName)%3B%0Aconsole.log(myMother.firstName%2C%20myMother.lastName)%3B%0A%0Aconsole.log(myFather.name())%3B%0A%0APerson.prototype.name%20%3D%20function()%20%7B%20%0A%20%20return%20this.lastName%20%2B%20%22%20-%20%22%20%2B%20this.firstName%3B%0A%7D%3B%0A%0Aconsole.log(myFather.name())%3B%0A%0A%0A)
+[try it](http://babeljs.io/repl/#?evaluate=true&lineWrap=false&presets=es2015%2Creact%2Cstage-2&code=function%20Person(first%2C%20last)%20%7B%0A%20%20%20%20this.firstName%20%3D%20first%3B%0A%7D%0A%0Avar%20myFather%20%3D%20new%20Person(%22John%22)%3B%0Avar%20myMother%20%3D%20new%20Person(%22Sally%22)%3B%0A%0APerson.prototype.lastName%20%3D%20%22Doe%22%3B%0A%0Aconsole.log(myFather.firstName%2C%20myFather.lastName)%3B%0Aconsole.log(myMother.firstName%2C%20myMother.lastName)%3B%0A%0A%2F%2Fconsole.log(myFather.name())%3B%0A%0APerson.prototype.name%20%3D%20function()%20%7B%20%0A%20%20return%20this.lastName%20%2B%20%22%20-%20%22%20%2B%20this.firstName%3B%0A%7D%3B%0A%0Aconsole.log(myFather.name())%3B%0A%0A%0A)
 
 ***
 
