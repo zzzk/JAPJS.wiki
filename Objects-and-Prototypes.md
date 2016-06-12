@@ -47,3 +47,20 @@ console.log(myMother.firstName, myMother.lastName);
 1. The Person function (=constructor function) is called with the given arguments and this bount to the newly created object.
 
 If a property is not found in the given object, the property of its __ proto__ object is taken
+
+***
+
+* you can also add functions to the prototype
+
+```js
+console.log(myFather.name());
+
+Person.prototype.name = function() { 
+  return this.lastName + " - " + this.firstName;
+};
+
+console.log(myFather.name());
+```
+
+
+[try it](function Person(first, last) {     this.firstName = first; }  var myFather = new Person("John"); var myMother = new Person("Sally");  Person.prototype.lastName = "Doe";  console.log(myFather.firstName, myFather.lastName); console.log(myMother.firstName, myMother.lastName);  //console.log(myFather.name());  Person.prototype.name = function() {    return this.lastName + " - " + this.firstName; };  console.log(myFather.name());)
