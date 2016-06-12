@@ -43,5 +43,7 @@ console.log(myMother.firstName, myMother.lastName);
 
 **What happens:**
 
-1. A new object is created; the Person Function's prototype object is bound as __proto__ to this object.
+1. A new object is created; the Person Function's prototype object is bound as __ proto__ to this object.
 1. The Person function (=constructor function) is called with the given arguments and this bount to the newly created object.
+
+If a property is not found in the given object, the property of its __ proto__ object is taken
