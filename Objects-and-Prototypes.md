@@ -16,20 +16,25 @@ In JavaScript (at least I) think in Objects and Functions. Although Functions ar
 
 * Prototypes are objects. They are referenced by other Objects.
 * Properties of Prototypes are 'transparent' accessible by the Objects that refer to the Prototype. 
-* Prototype can be chained.
+* Prototypes can be chained.
+* created with
+* => Object.create()
+* => the new operator
 
+
+## Examples
 * constructor functions
 
+```js
 function Person(first, last) {
     this.firstName = first;
-    this.lastName = last;
-    return this.firstName + " " + this.lastName;
 }
 
-var myFather = new Person("John", "Doe");
-var myMother = Person("Sally", "Silver");
+var myFather = new Person("John");
+var myMother = new Person("Sally");
+
+Person.prototype.lastName = "Doe";
 
 console.log(myFather);
 console.log(myMother);
-
-=> what is the result, and why?
+```
